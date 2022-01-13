@@ -1,13 +1,11 @@
-# Training Objectives
-
-## Lesson 1 
+# Lesson 1 
 
 * scripting basics
 * variables
 * output
 * user input
 
-## Lesson 2
+# Lesson 2
 
 * Comparison
 * boolean operators
@@ -17,24 +15,24 @@
 * break/continue
 * try/catch
 
-## Lesson 3
+# Lesson 3
 
 * advanced functions
 * function delegates
 
-## Lesson 4
+# Lesson 4
 
 * Classes
 
-## Lesson 5
+# Lesson 5
 
 * Strings
 * RegEx
 
-## Lesson 6
+# Lesson 6
 
 * Arrays/Collections
 
-## Lesson 7
+# Lesson 7
 
 * Asynchronous Programming
